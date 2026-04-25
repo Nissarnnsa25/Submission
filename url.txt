@@ -1,0 +1,7 @@
+## 🔗 Link
+
+## Google Colab Notebook:
+https://colab.research.google.com/drive/1uH00-PPZ3XX4bwIdEoDBaYyz9nigWjKw?usp=sharing
+
+## Streamlit Cloud Dashboard:
+https://public-ecommerce-dashboard---cdcmaulida-choirunnisa-utpjuupx9h.streamlit.app/
